@@ -1,0 +1,99 @@
+h1{
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    padding: 25px;
+    padding-top: 30px;
+}
+.name{
+    font-size:25px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+}
+.nameinput{
+    font-size: 20px;
+    padding-right:20px;
+
+    border: 5px rgb(240, 127, 146) solid;
+}
+.subject{
+    font-size:25px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+    
+}
+.subjectinput{
+    font-size: 20px;
+    padding-right:50px;
+    border: 5px rgb(240, 127, 146) solid;
+    
+}
+.classs{
+    font-size:25px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+}
+.classsinput{
+    font-size: 20px;
+    padding-right:20px;
+    
+    border: 5px rgb(240, 127, 146) solid;
+}
+.datee{
+    font-size: 30px;
+
+
+}
+.dateeinput{
+    font-size:30px;
+    
+    background-color: brown;
+    padding-right:20px;
+}
+
+    
+
+#but:hover{
+    color:rgb(137, 6, 28);
+    font-size: 25px;
+    border: 5px solid rgb(241, 165, 241);
+}
+#but{
+    font-size: 20px;
+    display:inline;
+}
+.order{
+    
+    text-align: left;
+    padding-left:100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:25px ;
+    padding-left: 30px;
+    
+}
+#para{
+    font-style:italic ;
+    font-size: 35px;
+    font-weight: bold;
+    padding-top:10px;
+
+}
+#para1{
+    font-size:25px;
+    margin:30px;
+    display: inline;
+}
+
+    
+
+    
+    
+    
+    
+    
+    
